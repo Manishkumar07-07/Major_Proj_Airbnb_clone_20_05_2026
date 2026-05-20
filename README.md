@@ -1,6 +1,6 @@
 # 🏡 Wanderlust – Airbnb Clone (MERN Stack)
 
-🔗 **Live Demo:** https://wanderlust-airbnb-clone-8tjz.onrender.com/
+🔗 **Live Demo:** https://major-project-lx86.onrender.com
 
 ---
 
@@ -65,7 +65,7 @@ Wanderlust is a full-stack Airbnb-inspired web application that allows users to 
 
 ## 🌐 Live Demo
 
-👉 https://wanderlust-airbnb-clone-8tjz.onrender.com/
+👉 https://major-project-lx86.onrender.com
 
 ---
 
